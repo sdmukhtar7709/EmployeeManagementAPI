@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "CqqXZDSAXhOVqkd7uJl3JgMmZ39qzwtR9F52Y3tJ/Yg=",
+  "Source": "EmployeeManagementAPI",
+  "BasePath": "_content/EmployeeManagementAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "EmployeeManagementAPI\\wwwroot",
+      "Source": "EmployeeManagementAPI",
+      "ContentRoot": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\",
+      "BasePath": "_content/EmployeeManagementAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\index.html",
+      "SourceId": "EmployeeManagementAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\",
+      "BasePath": "_content/EmployeeManagementAPI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\script.js",
+      "SourceId": "EmployeeManagementAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\",
+      "BasePath": "_content/EmployeeManagementAPI",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\style.css",
+      "SourceId": "EmployeeManagementAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\MUKHTAR SAYYED\\Desktop\\EmployeeManagementAPI\\wwwroot\\",
+      "BasePath": "_content/EmployeeManagementAPI",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}

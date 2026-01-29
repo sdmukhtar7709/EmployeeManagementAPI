@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Management (UI Demo)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <div>
+          <h1 class="site-title">Hotel Management</h1>
+          <p class="site-subtitle">Frontend demo that calls <strong>/api/employees</strong></p>
+        </div>
+
+        <nav class="header-actions">
+          <a class="link" href="/swagger">Swagger</a>
+          <button id="refreshBtn" class="button button--secondary" type="button">Refresh Staff</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="container">
+        <section class="hotel-card" aria-label="Hotel details">
+          <div>
+            <h2 class="hotel-title">Seaside View Hotel</h2>
+            <p class="muted">Goa, India</p>
+          </div>
+
+          <div class="hotel-stats">
+            <div class="stat">
+              <div class="stat-label">Price</div>
+              <div class="stat-value">₹3,999 <span class="muted">/ night</span></div>
+            </div>
+            <div class="stat">
+              <div class="stat-label">Rating</div>
+              <div class="stat-value">4.6 <span class="muted">(Excellent)</span></div>
+            </div>
+          </div>
+
+          <button id="bookBtn" class="button" type="button">Book Now</button>
+          <p id="bookMessage" class="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="section" aria-label="Staff list">
+          <div class="section-header">
+            <h2 class="section-title">Staff</h2>
+            <p class="section-subtitle muted">Loaded from your .NET API endpoint</p>
+          </div>
+
+          <div class="summary" aria-label="Staff summary">
+            <div class="summary-card">
+              <div class="summary-label">Total Staff</div>
+              <div id="totalStaff" class="summary-value">-</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">Departments</div>
+              <div id="departmentCount" class="summary-value">-</div>
+            </div>
+            <div class="summary-card">
+              <div class="summary-label">Average Salary</div>
+              <div id="avgSalary" class="summary-value">-</div>
+            </div>
+          </div>
+
+          <p id="status" class="status" role="status" aria-live="polite">Loading staff…</p>
+
+          <div id="staffGrid" class="grid" aria-label="Employee cards"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <span>EmployeeManagementAPI UI Demo</span>
+        <span class="muted">Static files served from <strong>wwwroot</strong></span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
